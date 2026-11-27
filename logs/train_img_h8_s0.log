@@ -1,0 +1,14 @@
+imgbc H=8 demos=500 frames=83579 device=cuda
+epoch   0 loss 0.2071  37s
+epoch   5 loss 0.0989  153s
+epoch  10 loss 0.0843  235s
+epoch  15 loss 0.0768  333s
+epoch  20 loss 0.0719  447s
+epoch  25 loss 0.0681  554s
+epoch  30 loss 0.0652  664s
+epoch  35 loss 0.0629  769s
+epoch  40 loss 0.0612  877s
+epoch  45 loss 0.0597  975s
+epoch  50 loss 0.0588  1076s
+epoch  55 loss 0.0583  1179s
+epoch  59 loss 0.0582  1268s

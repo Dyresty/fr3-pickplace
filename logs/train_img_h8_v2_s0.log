@@ -1,0 +1,22 @@
+imgbc H=8 demos=500 frames=79530 device=cuda
+epoch   0 loss 0.5160  31s  val chunk-L1 0.1584  val cube/goal xy err cm 0.73/0.58
+epoch   5 loss 0.1448  105s  val chunk-L1 0.1000  val cube/goal xy err cm 0.24/0.36
+epoch  10 loss 0.1160  184s  val chunk-L1 0.0846  val cube/goal xy err cm 0.15/0.27
+epoch  15 loss 0.1024  264s  val chunk-L1 0.0779  val cube/goal xy err cm 0.12/0.21
+epoch  20 loss 0.0945  348s  val chunk-L1 0.0702  val cube/goal xy err cm 0.11/0.16
+epoch  25 loss 0.0885  432s  val chunk-L1 0.0680  val cube/goal xy err cm 0.09/0.19
+epoch  30 loss 0.0839  513s  val chunk-L1 0.0665  val cube/goal xy err cm 0.09/0.14
+epoch  35 loss 0.0801  594s  val chunk-L1 0.0636  val cube/goal xy err cm 0.09/0.14
+epoch  40 loss 0.0770  670s  val chunk-L1 0.0618  val cube/goal xy err cm 0.08/0.11
+epoch  45 loss 0.0744  746s  val chunk-L1 0.0613  val cube/goal xy err cm 0.08/0.13
+epoch  50 loss 0.0722  825s  val chunk-L1 0.0606  val cube/goal xy err cm 0.07/0.12
+epoch  55 loss 0.0704  903s  val chunk-L1 0.0603  val cube/goal xy err cm 0.07/0.13
+epoch  60 loss 0.0687  979s  val chunk-L1 0.0592  val cube/goal xy err cm 0.07/0.12
+epoch  65 loss 0.0671  1060s  val chunk-L1 0.0579  val cube/goal xy err cm 0.06/0.10
+epoch  70 loss 0.0660  1138s  val chunk-L1 0.0572  val cube/goal xy err cm 0.06/0.11
+epoch  75 loss 0.0649  1215s  val chunk-L1 0.0573  val cube/goal xy err cm 0.07/0.10
+epoch  80 loss 0.0641  1294s  val chunk-L1 0.0565  val cube/goal xy err cm 0.06/0.09
+epoch  85 loss 0.0634  1380s  val chunk-L1 0.0565  val cube/goal xy err cm 0.06/0.09
+epoch  90 loss 0.0629  1467s  val chunk-L1 0.0563  val cube/goal xy err cm 0.06/0.10
+epoch  95 loss 0.0627  1549s  val chunk-L1 0.0562  val cube/goal xy err cm 0.06/0.10
+epoch  99 loss 0.0626  1615s  val chunk-L1 0.0562  val cube/goal xy err cm 0.06/0.10

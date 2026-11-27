@@ -1,0 +1,1 @@
+{"ckpt": "runs/bc_h8_s2.pt", "episodes": 100, "successes": 26, "success_rate": 0.26, "wilson95": [0.18404578126986462, 0.35371172631861636], "exec_horizon": 1, "mean_steps_success": 176.69230769230768}

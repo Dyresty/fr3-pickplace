@@ -1,0 +1,7 @@
+__pycache__/
+runs/
+data/
+*.pt
+*.npz
+assets_fr3/
+.venv/
